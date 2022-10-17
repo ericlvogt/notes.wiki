@@ -1,0 +1,16 @@
+# C#
+## Summary
+Microsoft's previously proprietary object-oriented complied language
+## Libraries
+- Entity Framework
+- PDF Lib
+- Closed XML
+- Open XML
+- Windows Forms
+- ASP.NET
+- ASP.NET Core
+### Progression of Frameworks
+- .NET Framework
+- .NET Core
+- .NET 5.0
+- .NET 6.0
