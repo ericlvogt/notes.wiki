@@ -6,3 +6,6 @@ The language everything is written in
 - Redux
 - jQuery
 - Angular
+
+## Package Managers
+- npm - node package manager

@@ -14,6 +14,6 @@
 - PHP
 - Cobalt
 - SQL
+ - T-SQL
 - Web Assembly
 - Assembly
-- 

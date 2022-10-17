@@ -14,3 +14,6 @@ Microsoft's previously proprietary object-oriented complied language
 - .NET Core
 - .NET 5.0
 - .NET 6.0
+
+## Package Manager
+- NuGet
