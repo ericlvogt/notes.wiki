@@ -8,4 +8,7 @@ Next generation of the world wide web. The concept is to utilize Block chain tec
 ## Object-Oriented
 ## OOP Object-Oriented Programming
 ## Functional Programming
-
+## Agile
+## DevOps
+## Scrum
+## Unity
