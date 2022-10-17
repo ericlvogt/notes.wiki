@@ -9,6 +9,7 @@ Microsoft's previously proprietary object-oriented complied language
 - Windows Forms
 - ASP.NET
 - ASP.NET Core
+- Ninject
 ### Progression of Frameworks
 - .NET Framework
 - .NET Core

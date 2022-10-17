@@ -12,3 +12,6 @@ Next generation of the world wide web. The concept is to utilize Block chain tec
 ## DevOps
 ## Scrum
 ## Unity
+## Object-Relational Mapping
+## Dependency Injection
+## Polymorphism
