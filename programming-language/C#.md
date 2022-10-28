@@ -1,6 +1,7 @@
 # C#
 ## Summary
 Microsoft's previously proprietary object-oriented complied language
+
 ## Libraries
 - Entity Framework
 - PDF Lib
@@ -10,6 +11,7 @@ Microsoft's previously proprietary object-oriented complied language
 - ASP.NET
 - ASP.NET Core
 - Ninject
+
 ### Progression of Frameworks
 - .NET Framework
 - .NET Core
@@ -18,3 +20,8 @@ Microsoft's previously proprietary object-oriented complied language
 
 ## Package Manager
 - NuGet
+
+## Test Frameworks
+- NUnit
+- XUnit
+- MSTest

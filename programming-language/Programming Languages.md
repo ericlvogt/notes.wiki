@@ -13,7 +13,7 @@
 - Kotlin
 - PHP
 - Cobalt
-- SQL
- - T-SQL
+- SQL - Structured Query Language
+  - T-SQL - Transact SQL
 - Web Assembly
 - Assembly

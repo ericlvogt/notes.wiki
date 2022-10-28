@@ -9,3 +9,7 @@ The language everything is written in
 
 ## Package Managers
 - npm - node package manager
+
+## Test Frameworks
+- Mocha
+- Jest
