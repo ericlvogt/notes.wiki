@@ -33,3 +33,30 @@ Use of neural networks
 ### Team Foundation Server
 ### GitHub
 ### GitLab
+## Application Programming Interface (API)
+a way for two or more computer programs to communicate with each other.
+### Web API
+### Remote Procedure Call (RPC)
+#### gRPC
+## Cloud
+## as a Service (aaS)
+### Software SaaS
+### Platform PaaS
+### Function Faas
+### Infrastructure IaaS
+## Front End
+## Back End
+## Middle Ware
+## Containers
+### Docker
+### Kubernetes - Container Orchestration
+
+## Client
+## Server
+## Active Directory
+## OAuth
+## RSA
+## AJAX (Asynchronous JavaScript and XML)
+
+## Bootstrap
+
